@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="orbitspy-token" content="__TOKEN__">
+<title>OrbitSpy</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Orbit<span>Spy</span></div>
+  <div class="clock"><span id="clk-utc">--:--:--</span> <small>UTC</small><br><small id="clk-local"></small></div>
+  <div class="sim">
+    <button id="btn-live" title="Return to real time (Space toggles pause)">Live</button>
+    <button id="btn-pause" title="Pause / resume (Space)">Pause</button>
+    <select id="sel-speed" title="Simulation speed">
+      <option value="1">×1</option><option value="10">×10</option><option value="60">×60</option>
+      <option value="600">×600</option><option value="3600">×3600</option><option value="-60">×−60</option>
+    </select>
+    <button id="btn-back" title="Back 10 minutes">−10m</button>
+    <button id="btn-fwd" title="Forward 10 minutes">+10m</button>
+  </div>
+  <div class="spacer"></div>
+  <div id="chip-cat" class="chip" title="Element sets in the catalog">0 sats</div>
+  <button id="btn-update" title="Download element sets now (U)">Update TLEs</button>
+  <button id="btn-proj" title="Switch flat map / globe (M)">Globe</button>
+  <button id="btn-night" title="Night-vision (red) mode (N)">Night</button>
+</header>
+<main>
+  <section id="mapwrap">
+    <canvas id="map"></canvas>
+    <div id="hud"></div>
+    <div id="toast" hidden></div>
+  </section>
+  <aside>
+    <nav id="tabs">
+      <button data-tab="track" class="on">Tracking</button>
+      <button data-tab="passes">Passes</button>
+      <button data-tab="catalog">Catalog</button>
+      <button data-tab="sources">Repositories</button>
+      <button data-tab="settings">Settings</button>
+    </nav>
+    <div id="panel-track" class="panel on"></div>
+    <div id="panel-passes" class="panel"></div>
+    <div id="panel-catalog" class="panel"></div>
+    <div id="panel-sources" class="panel"></div>
+    <div id="panel-settings" class="panel"></div>
+  </aside>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
