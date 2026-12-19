@@ -10,3 +10,7 @@ Dependencies:  Python 3.9+, halfway modern web browser.
 How to run it:  Download the code, in whatever way you like.  Change directories to the root of the project (orbitspy by default).  Export the PYTHONPATH environment variable (export PYTHONPATH=src).  Tell python to run the orbitspy module (python3 -m orbitspy).  It will pop open in a new browser tab.
 
 What it doesn't do:  The dishes.  Your homework.  Your taxes.
+
+If you like it, use it.  If you want to make improvements, submit a PR.  If you want to steal it, that's just not very nice.
+
+And in case it hasn't registered by now, I'm not really taking this whole thing seriously.  It works on my machine, so I'm happy.
