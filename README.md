@@ -7,7 +7,7 @@ The purpose of this project was to take the ideas of David H Ransom's STSOrbit P
 
 Dependencies:  Python 3.9+, halfway modern web browser.
 
-How to run it:  Download the code, in whatever way you like.  Change directories to the root of the project (orbitspy by default).  Export the PYTHONPATH environment variable (export PYTHONPATH=src).  Tell python to run the orbitspy module (python3 -m orbitspy).  It will pop open in a new browser tab.
+How to run it:  Download the code, in whatever way you like.  Change directories to the root directory of the project (orbitspy by default).  Export the PYTHONPATH environment variable (export PYTHONPATH=src).  Tell python to run the orbitspy module (python3 -m orbitspy).  It will pop open in a new browser tab.
 
 What it doesn't do:  The dishes.  Your homework.  Your taxes.
 
